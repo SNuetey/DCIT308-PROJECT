@@ -1,0 +1,2 @@
+code,amount,date,phase,category,accountId,receiptId
+22,68.0,2022-08-16,SALES,money,14,1425

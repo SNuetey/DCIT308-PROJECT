@@ -1,0 +1,1 @@
+receiptId,expenditureCode,filePath,status
